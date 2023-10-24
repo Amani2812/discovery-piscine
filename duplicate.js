@@ -1,2 +1,2 @@
 let duplicate = "Hello there , Hello there !"
-console.log(duplicate);
+console.log(sentence);
