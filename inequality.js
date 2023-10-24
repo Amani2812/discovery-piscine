@@ -1,1 +1,1 @@
-let inequality = 5
+let inequality = Number(undefined)
