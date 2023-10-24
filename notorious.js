@@ -1,2 +1,2 @@
-let biggie = Number.MAX_VALUE
-let smalls = Number.MIN_SAFE_INTEGER
+let biggie = Number.biggie 
+let smalls = Number.smalls
