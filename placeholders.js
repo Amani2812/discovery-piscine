@@ -1,1 +1,1 @@
-let presentation = `Hello,my name is ${name} and i am ${age} years old`
+let presentation = `Hello,my name is ${name} and I'm ${age} years old`
