@@ -1,2 +1,2 @@
-let presentation = `Hello, my name is amani`
-let presentation2 = `i am 20 years old`
+let presentation = ("my name is amani and i am 20 years old")
+age = 20
