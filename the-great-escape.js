@@ -1,2 +1,3 @@
-let escapeFromDelimiters = "\"\'"
-console.log(escapeFromDelimiters)
+let escapeFromDelimiters = "\"\'\`"
+console.log(escapeFromDelimiters);
+let escapeTheEscape = "\\"
