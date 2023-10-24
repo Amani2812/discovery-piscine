@@ -1,1 +1,2 @@
-let "i still love you!!" = love 
+console.log(love)
+let word = "I still love you"
