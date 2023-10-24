@@ -1,1 +1,1 @@
-let presentation = (Hello, my name is amani/i am 20 years old)
+let presentation = Hello, my name is amani and i am 20 years old
