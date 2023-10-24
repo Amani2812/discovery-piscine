@@ -1,2 +1,2 @@
-let duplicate = "Hello there , Hello there !"
+let duplicate = sentence + sentence
 console.log(sentence);
