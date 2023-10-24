@@ -1,2 +1,2 @@
-let biggie = Number.biggie 
-let smalls = Number.smalls
+let biggie = Number.MAX_VALUE 
+let smalls = Number.MAX_VALUE * -1
