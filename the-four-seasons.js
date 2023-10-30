@@ -1,6 +1,6 @@
-let seasonsArray =[
+let seasonsArray = [
     spring ,
     summer ,
     autumn ,
-    winter ,
+    winter
 ]
