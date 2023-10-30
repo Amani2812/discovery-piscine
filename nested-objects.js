@@ -1,8 +1,7 @@
 let address ={
     city: "String" ,
     postcode: Number ,
-    street: Object
-    name: "String",
+let street: Object
+    name: "String" ,
     number: Number ,
-}
-console.log(nested-objects)
+console.log(nested) 
