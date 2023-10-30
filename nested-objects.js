@@ -1,7 +1,7 @@
 let address ={
     city: "String" ,
     postcode: Number ,
-let street: Object ,
+    street: Object ,
     name: string ,
     number: Number ,
 }
