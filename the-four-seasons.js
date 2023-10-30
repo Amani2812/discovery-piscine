@@ -1,1 +1,6 @@
-let seasonsArray = ["spring","summer, autumn, winter"]
+let seasonsArray =[
+    name: "spring"
+    name2: "summer"
+    name3: "autumn"
+    name4: "winter"
+]
