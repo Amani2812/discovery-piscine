@@ -1,9 +1,9 @@
 let address ={
     city: "string" ,
-    postcode: Number ,
+    postcode: 9 ,
     street: {
      name: "string" ,
-     number: Number ,
+     number: 8 ,
     }
 }
 console.log(address) 
