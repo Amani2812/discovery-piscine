@@ -1,5 +1,5 @@
-let city = String
+let city = "String"
 let postcode = Number
 let street = Object
-name = String
+name = "String"
 number = Number
