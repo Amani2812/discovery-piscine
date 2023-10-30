@@ -1,4 +1,4 @@
 
-alterEgo.self = "'altered'"
-alterEgo.fullName = "firstname"+"/"+"lastName"
-alterEgo.points = 10
+alterEgo.self = 'altered'
+alterEgo.fullName = alterEgo.firstname + alterEgo.lastName
+alterEgo.points = alterEgo.10
