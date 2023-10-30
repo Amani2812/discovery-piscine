@@ -1,6 +1,6 @@
 let human ={
     name: "Amani" ,
     age: 20 ,
-    secureluggage : false
+    secureLuggage : false
 }
 console.log(human)
