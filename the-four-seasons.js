@@ -1,5 +1,5 @@
 let seasonsArray =[
-    spring ,//
+    spring ,
     summer ,
     autumn ,
     winter ,
