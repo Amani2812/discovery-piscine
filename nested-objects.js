@@ -1,7 +1,7 @@
 let address ={
     city: "string" ,
     postcode: Number ,
-    street: {
+    street:{
       name: "string" ,
      number: Number ,
     }
