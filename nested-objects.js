@@ -1,5 +1,7 @@
-let city = "String"
-let postcode = Number
-let street = Object
-name = "String"
-number = Number
+let address ={
+    city: "string" ,
+    postcode: Number ,
+    street: Object
+}
+    name: "string"
+    number: number ,
