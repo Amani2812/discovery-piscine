@@ -1,1 +1,1 @@
-let seasonsArray = [spring,summer,autmun,winter]
+let seasonsArray = [spring, summer, autmun, winter]
