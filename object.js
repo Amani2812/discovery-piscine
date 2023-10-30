@@ -1,4 +1,4 @@
-let human ={
+let human = {
     name: "Amani" ,
     age: 20 ,
     secureLuggage : false
