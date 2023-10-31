@@ -1,3 +1,3 @@
-replaceMe = {pif ,paf ,pom}
+replaceMe = { pif ,paf ,pom}
 replaceMe[2] = 'great'
 console.log(pif,paf,great)
