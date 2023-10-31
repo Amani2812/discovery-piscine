@@ -1,10 +1,11 @@
-replaceMe =[
-pif ,
-paf ,
-pom
-]
-replaceMe[2] = 'great'
-let first = pif [0]
-let second = paf [1]
-let third = pom [2]
+replaceMe = {
+    first: pif ,
+    second : paf ,
+    third : great , 
+}
+console.log(pif ,paf ,great)
+
+let pif = first [0],
+let paf = second [1],
+let great = third [2] 
 console.log(second,first,third)
