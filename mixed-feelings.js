@@ -1,5 +1,6 @@
-let mixedFeelings = {
-type: "anger"/"happiness"/"fear",
-level: 3/4/8 ,
+let mixedFeelings ={
+    type = "happiness" ,"anger" , "fear" 
+    level = 2,3,8
 }
-console.log(mixedFeelings)
+    
+    
