@@ -1,6 +1,10 @@
-replaceMe = {pif ,paf ,pom}
-let pif = [0]
-let paf = [1]
-let pom = [2]
+replaceMe =[
+pif ,
+paf ,
+pom
+]
 replaceMe[2] = 'great'
-console.log(pif,paf,great)
+let first = pif [0]
+let second = paf [1]
+let third = pom [2]
+console.log(second,first,third)
