@@ -1,6 +1,8 @@
-let replaceMe =[
+let replaceMe=[
     'pif' ,
     'paf' ,
     'pom'
 ]
-replaceMe (pom = 'great')
+replaceMe[2] = 'great'
+console.log = ('pif','paf','pom')
+ama
