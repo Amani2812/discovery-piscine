@@ -1,4 +1,4 @@
-let mixedFeelings=[
+let mixedFeelings = [
     'fear',
     'anger',
     'disgust'
