@@ -1,4 +1,5 @@
-const mixedFeelings = ["fear", "anger", "disgust"];
+const mixedFeelings = [];
+
 let emotion ={
     level:7 ,
     type: "disgust"
