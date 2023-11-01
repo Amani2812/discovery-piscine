@@ -1,4 +1,4 @@
-let whiteRabbit = {
+whiteRabbit = {
      [] = 76
 };
 console.log (whiteRabbit)
