@@ -8,3 +8,4 @@ let emotion ={
 for (let i=0; i<3; i++){
     mixedFeelings.push(emotion)
 }
+
