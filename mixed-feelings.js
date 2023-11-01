@@ -1,5 +1,8 @@
 let mixedFeelings =[
-type:'fear','anger','disgust'
+type:
+'fear',
+'anger',
+'disgust'
  ]
 let level =[
     fear:'7' ,
