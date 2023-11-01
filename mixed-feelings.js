@@ -1,2 +1,2 @@
 const mixedFeelings = ["fear", "anger", "disgust"];
-let level = {3,4,5};
+const type = [3,5,6]
