@@ -1,6 +1,10 @@
-let mixedFeelings ={
-    type = "happiness" ,"anger" , "fear" 
-    level = 2,3,8
+let mixedFeelings =[
+    'fear' , 
+    'anger', 
+    'disgust'
+]
+let level ={
+    fear:7 ,
+    anger:9 , 
+    disgust: 2
 }
-    
-    
