@@ -3,7 +3,7 @@ let mixedFeelings =[
 'anger',
 'disgust'
  ]
-let level =[
+level =[
     fear: 7 ,
     anger: 9 , 
     disgust: 2 
