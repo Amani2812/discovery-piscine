@@ -6,5 +6,5 @@ const mainHouse = {
       bathrooms: 3,
     },
 }
-let acidHouse = mainHouse
-let deepHouse = mainHouse
+acidHouse = mainHouse
+deepHouse = mainHouse
