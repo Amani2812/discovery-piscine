@@ -7,4 +7,4 @@ let acidHouse = {
     },
 }
 acidHouse = mainHouse
-deepHouse = mainHouse
+let deepHouse = mainHouse
