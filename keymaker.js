@@ -1,5 +1,7 @@
-whiteRabbit = {
-     [] = 76
+const whiteRabbit = {
+    "🐰": "78"
 };
-console.log (whiteRabbit)
-let traitor = secretData.mrReagan;
+const secretData = {
+    'Mr. Reagan': '27'
+};
+const traitor = secretData['Mr. Reagan'];
