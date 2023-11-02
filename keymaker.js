@@ -1,8 +1,8 @@
 const whiteRabbit = {
     '🐰': (56)
 };
-const traitor = secretData.MrReagan;
+const traitor = secretData.mrReagan;
 secretData = {
-    MrReagan:"traitor"
+    mrReagan:"traitor"
 };
 if (traitor = secretData[mrReagan]);
