@@ -1,4 +1,2 @@
-let loot = vault[89];
-console.log("Loot");
-vault[89] = '1/2 MM $';
-console.log("Updated vault");
+let loot = vault[secret];
+vault[secret] = "The secret has been compromised. Take necessary actions immediately."
