@@ -1,4 +1,4 @@
-const mainHouse = {
+const acidHouse = {
     garage: true,
     garden: true,
     rooms: {
