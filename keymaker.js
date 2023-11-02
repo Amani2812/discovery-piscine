@@ -3,6 +3,6 @@ const whiteRabbit = {
 };
 const traitor = secretData.mrReagan;
 secretData = {
-    mrReagan:"traitor"
+    "Mr.Reagan":"traitor"
 };
 if (traitor = secretData[mrReagan]);
