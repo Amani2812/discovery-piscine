@@ -1,2 +1,2 @@
-rounded_num = round(num, decimal_places)
-truncated_num = int(num)
+let rounded = num
+let truncated = num
