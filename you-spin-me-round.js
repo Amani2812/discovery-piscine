@@ -1,2 +1,2 @@
-let rounded_num = round(num)
-let truncated_num = math.trunc(num)
+let roundedNum = Math.round(num);
+let truncatedNum = Math.trunc(num);
