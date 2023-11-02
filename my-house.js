@@ -1,4 +1,4 @@
-const acidHouse = {
+let acidHouse = {
     garage: true,
     garden: true,
     rooms: {
