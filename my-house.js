@@ -1,7 +1,6 @@
 let acidHouse = {
     garage: true,
-    garden: true,
-    door: 'red'
+    door: 'red',
     rooms: {
       bedrooms: 5,
       bathrooms: 3,
