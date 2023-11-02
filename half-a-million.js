@@ -1,2 +1,2 @@
-loot = vault[hello]
-vault[hello] = '1/2 MM $'
+loot = vault[96]
+vault[96] = '1/2 MM $'
