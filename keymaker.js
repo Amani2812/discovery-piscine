@@ -3,5 +3,5 @@ const whiteRabbit = {
 };
 const traitor = secretData['MrReagan'];
 secretData = {
-    "MrReagan" : (78) 
+    "MrReagan" : ('cypher') 
 };
