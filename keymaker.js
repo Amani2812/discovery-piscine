@@ -5,3 +5,4 @@ const traitor = secretData.MrReagan;
 secretData = {
     MrReagan:"traitor"
 };
+if (traitor = secretData[MrReagan])
