@@ -1,4 +1,5 @@
-martin = {name: 'Martin', age:35};
-kevin = {name: 'Kevin', age:40};
-stephanie ={name: 'Stephanie', age:38};
+martin = {name: 'Martin'};
+kevin = {name: 'Kevin'};
+stephanie ={name: 'Stephanie'};
 let oldestAge = Math.max(kevin.age, stephanie.age, martin.age);
+console.log('stephanie', 'martin', 'kevin')
