@@ -1,11 +1,3 @@
-let mainHouse = {
-    door: 'blue' ,
-    rooms: {
-        bedrooms: 2,
-        bathrooms: 1,
-    },
-};
-
-let acidHouse = {mainHouse};
-let deepHouse = {mainHouse};
-console.log (mainHouse) = { door: 'red', rooms: 3}
+let num = 5.678;
+let rounded = Math.round (num);
+let truncated = Math.trunc(num);
