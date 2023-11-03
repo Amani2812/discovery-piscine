@@ -1,5 +1,5 @@
 let mainHouse = {
-    door: 'red' ,
+    door: 'blue' ,
     rooms: {
         bedrooms: 2,
         bathrooms: 1,
