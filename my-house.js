@@ -1,4 +1,4 @@
-let mainHouse = {
+let acidHouse = {
   door: 'blue' ,
   rooms: {
       bedrooms: 2,
@@ -6,6 +6,7 @@ let mainHouse = {
   },
 };
 
-let acidHouse = {mainHouse};
+acidHouse = {mainHouse};
 let deepHouse = {mainHouse};
 console.log (mainHouse) = { door: 'red', rooms: 3}
+console.log (acidHouse) = { door: 'red', rooms: 3}
