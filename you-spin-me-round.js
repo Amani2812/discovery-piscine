@@ -1,4 +1,4 @@
-num = 2.8;
+num = Math.round;
 let rounded = Math.round(num);
 let truncated = Math.trunc(num);
 
