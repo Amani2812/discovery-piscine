@@ -1,2 +1,12 @@
-let roundedNum = Math.floor(num + 0.5);
-let truncatedNum = Math.trunc(num);
+let mainHouse = {
+    door: 'red' ,
+    rooms: {
+        bedrooms: 2,
+        bathrooms: 1,
+    },
+};
+
+let acidHouse = {mainHouse};
+let deepHouse = (mainHouse);
+console.log (mainHouse) // { door: 'red', rooms: 3}
+console.log (acidHouse) // { door: 'red', rooms: 3}
