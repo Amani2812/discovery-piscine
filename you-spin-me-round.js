@@ -1,3 +1,3 @@
 num = 5.678;
 let rounded = Math.roundedValue;
-let truncated = num.trunc;
+let truncated = Math.trunc;
