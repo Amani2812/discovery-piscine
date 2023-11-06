@@ -1,2 +1,3 @@
-let noCaps = 'message'
-let allCaps = 'MESSAGE'
+let nmessage = 'Hello, World!';
+let noCaps = message.toLowerCase();
+let allCaps = message.toUpperCase();
