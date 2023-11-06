@@ -1,3 +1,3 @@
 const popArtists = ['Pablo Picasso', 'Andy Warhol','Louise Bourgeois'];
-popArtists.pop();
-popArtists.shift();
+const PabloPicasso = popArtists.shift();
+const LouiseBourgeois = popArtists.shift();
