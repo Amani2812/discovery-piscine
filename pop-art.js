@@ -1,3 +1,3 @@
-popArtists = ['Pablo Picasso', 'Selena Gomez','Louise Bourgeois'];
+popArtists = ['Pablo Picasso', 'Andy Warhol','Louise Bourgeois'];
 popArtists.pop();
 popArtists.shift();
