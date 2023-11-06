@@ -1,2 +1,2 @@
-words = ['Hello', 'there', '!',' '] ;
-let ratchetClap = words.join("👏" + "👏" ) ;
+words = ['Hello', 'there', '!'] ;
+let ratchetClap = words.join("👏") + "👏" ;
