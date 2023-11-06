@@ -1,2 +1,2 @@
-let words = ["what","do","you","want"]
+words = ["what","do","you","want"]
 let rachetClap = words.join("👏") + "👏"
