@@ -1,0 +1,1 @@
+let rachetClap = words.join("👏") + "👏";
