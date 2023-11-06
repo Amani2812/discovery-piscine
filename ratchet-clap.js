@@ -1,2 +1,1 @@
-words = ["what","you","doing"]
-let rachetClap = words.join("👏" + "👏" )
+let ratchetClap = words.join("👏" + "👏" )
