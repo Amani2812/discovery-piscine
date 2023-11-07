@@ -1,3 +1,3 @@
-name = Arthur
+let Arthur = name 
 excalibur = pulled
 
