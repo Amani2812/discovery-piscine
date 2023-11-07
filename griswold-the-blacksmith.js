@@ -1,12 +1,10 @@
-let goods = [
-    { name: 'arrows', price: 3 },
-    { name: 'boots', price: 44 },
-    { name: 'sword', price: 299.99 }
-]
-let purchasableGoods = [];
-for (let i = 0; i < goods.length; i++) {
-    if (goods[i].price <= playerBudget) {
-      purchasableGoods.push(goods[i]);
-    }
-  }
-  
+const purchaseableGoods = [];
+if (playerCoins >= 3) {
+    purchaseableGoods.push('arrows');
+}
+if (playerCoins >= 44) {
+    purchaseableGoods.push('boots');
+}
+if (playerCoins >= 299.99) {
+    purchaseableGoods.push('sword');
+}
