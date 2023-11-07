@@ -1,2 +1,2 @@
-word = "mirror"
-let mirror = String(word.reversed())
+let mirror =  word 
+const reversed = mirror.reverse();
