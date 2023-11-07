@@ -1,3 +1,3 @@
-if (name = 'Arthur')
+(name = 'Arthur')
 excalibur = 'pulled'
 
