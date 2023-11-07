@@ -1,5 +1,4 @@
-let Arthur = name 
-arthur = excalibur
+let Arthur = name
 let pulled = excalibur
-excalibur = pulled 
+if(excalibur = pulled) 
 console.log(Arthur)
