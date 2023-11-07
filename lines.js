@@ -1,1 +1,2 @@
-const linesCount = poem.split('\n')
+let linesCount = "poem";
+console.log(linesCount.trim());
