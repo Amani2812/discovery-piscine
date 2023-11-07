@@ -4,3 +4,4 @@ for (let i = 0; i < goods.length; i++) {
       purchasableGoods.push(goods[i]);
     }
   }
+  let goods
