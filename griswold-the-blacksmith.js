@@ -1,10 +1,10 @@
-let purchaseableGoods = []
+let purchasableGoods = []
 if (playerCoins >= 3) {
-    purchaseableGoods.push('arrows');
+    purchasableGoods.push('arrows');
 }
 if (playerCoins >= 44) {
-    purchaseableGoods.push('boots');
+    purchasableGoods.push('boots');
 }
 if (playerCoins >= 299.99) {
-    purchaseableGoods.push('sword');
+    purchasableGoods.push('sword');
 };
