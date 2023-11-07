@@ -1,4 +1,4 @@
-const purchaseableGoods = [];
+let purchaseableGoods = [];
 if (playerCoins >= 3) {
     purchaseableGoods.push('arrows');
 }
