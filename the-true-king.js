@@ -1,3 +1,3 @@
 if (name = 'Arthur')
-{excalibur = 'pulled'
-}
+excalibur = 'pulled'
+
