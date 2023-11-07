@@ -1,1 +1,1 @@
-let linesCount = poem.trim(8).split('\n')
+let linesCount = 'poem'.split('\n') 
