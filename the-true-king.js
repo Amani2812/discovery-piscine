@@ -1,3 +1,3 @@
 let Arthur = name 
-excalibur = pulled
-
+let pulled = excalibur
+console.log(Arthur)
