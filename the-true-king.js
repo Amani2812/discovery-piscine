@@ -1,3 +1,3 @@
-(name = 'Arthur')
-let excalibur = 'pulled'
+name = 'Arthur'
+excalibur = 'pulled'
 
