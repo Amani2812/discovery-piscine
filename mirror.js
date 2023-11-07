@@ -1,2 +1,2 @@
-let mirror =  word 
-const reversed = mirror.reverse();
+let mirror = [word]; 
+mirror.reverse();
