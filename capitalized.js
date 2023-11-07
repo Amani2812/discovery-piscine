@@ -1,2 +1,2 @@
-let word = "Hello";
+word = "Hello";
 let capitalized = word.charAt(0).toUpperCase() + word.slice(1).toLowerCase();
