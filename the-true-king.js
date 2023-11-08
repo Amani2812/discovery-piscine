@@ -1,5 +1,5 @@
 name = 'Arthur';
-let excalibur;
+excalibur;
 if (name ='Arthur') 
 {
     excalibur = 'pulled';
