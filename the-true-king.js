@@ -1,4 +1,4 @@
-let name = 'Arthur';
+name = 'Arthur';
 let excalibur;
 if (name ='Arthur') 
 {
