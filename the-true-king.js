@@ -1,3 +1,3 @@
-let pulled = excalibur;
-if(excalibur = pulled);
+'pulled' = excalibur;
+if(excalibur = 'pulled');
 name = 'Arthur'
