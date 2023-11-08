@@ -1,4 +1,4 @@
-if (name ='Arthur') 
-{
-    excalibur = 'pulled';
-}
+name = Arthur;
+let pulled = excalibur;
+if (excalibur = pulled);
+Arthur = pulled
