@@ -1,3 +1,3 @@
 name = 'Arthur';
 if(excalibur = 'pulled');
-pulled = excalibur
+let pulled = excalibur
