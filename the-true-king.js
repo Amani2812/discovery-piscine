@@ -1,6 +1,10 @@
-let Arthur 
-name = Arthur;
-let pulled = excalibur
-if(excalibur = pulled);
-Arthur: excalibur
+name = 'Arthur';
+let excalibur;
+
+if (name === 'Arthur') {
+    excalibur = 'pulled';
+} else {
+    excalibur = 'not pulled';
+}
+
 console.log (Arthur)
