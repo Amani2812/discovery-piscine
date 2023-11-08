@@ -1,4 +1,4 @@
 let Arthur;
-name = Arthur = excalibur 
+name = Arthur
 let pulled
 if (excalibur = 'pulled' );
