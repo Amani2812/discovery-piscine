@@ -1,5 +1,5 @@
 let Arthur 
 name = Arthur;
-let pulled = excalibur;
-if (excalibur = pulled);
-Arthur = pulled
+let pulled = excalibur
+if (excalibur = 'pulled');
+Arthur = excalibur
