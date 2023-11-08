@@ -1,3 +1,2 @@
-'pulled' = excalibur;
+name = 'Arthur';
 if(excalibur = 'pulled');
-name = 'Arthur'
