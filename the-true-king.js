@@ -1,3 +1,4 @@
+let Arthur 
 name = 'Arthur';
 excalibur;
 if (name === 'Arthur') {
