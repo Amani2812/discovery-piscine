@@ -1,3 +1,3 @@
 let Arthur;
 name = Arthur ;
-excalibur = 'pulled'
+if (excalibur = 'pulled' );
