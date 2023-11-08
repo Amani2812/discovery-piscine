@@ -1,4 +1,4 @@
 let Arthur;
-name = Arthur
-let pulled
+name = Arthur;
+let pulled;
 if (excalibur = 'pulled' );
