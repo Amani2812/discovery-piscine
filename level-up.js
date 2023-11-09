@@ -1,9 +1,7 @@
 function shaker(quantity, fruit, alcohol) {
-    let cocktail;
     if (alcohol) {
-        cocktail = `Shaking ${quantity} units of ${fruit} with alcohol to make a ${fruit} cocktail.`;
+        return `${quantity} ${fruit} cocktail`;
     } else {
-        cocktail = `${quantity} ${fruit} cocktail`;
+        return `${quantity} ${fruit} milkshake`;
     }
-    return cocktail;
 }
