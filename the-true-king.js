@@ -1,5 +1,4 @@
-name = 'Arthur';
-if (name = 'Arthur') 
-{
-    excalibur = 'pulled';
-}
+name = 'Arthur'
+excalibur = 'not pulled'
+if name == 'Arthur':
+    excalibur = 'pulled'
