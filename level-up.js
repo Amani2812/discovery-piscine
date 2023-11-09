@@ -1,7 +1,8 @@
 function shaker(quantity, fruit, alcohol) {
-    if (alcohol) {
-        return `${quantity}, ${fruit} cocktail`;
+    if (alcohol) 
+    {
+        return `${quantity} ${fruit} cocktail`;
     } else {
-        return `${quantity}, ${fruit} milkshake`;
+        return `${quantity} ${fruit} milkshake`;
     }
 }
