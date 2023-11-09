@@ -1,4 +1,4 @@
-let Arthur;
-name = Arthur;
-let pulled = excalibur;
-if (excalibur = 'pulled');
+name = 'Arthur'
+excalibur = None
+if (name == 'Arthur':
+    excalibur = 'pulled')
