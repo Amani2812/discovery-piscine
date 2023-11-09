@@ -1,4 +1,4 @@
-Name = 'Arthur';
+name = 'Arthur';
 if (name = 'Arthur') 
 {
     excalibur = 'pulled';
