@@ -1,4 +1,6 @@
-name = 'Arthur'
-excalibur = 'pulled'
-if (name = 'Arthur')
-    excalibur = 'pulled'
+Name = 'Arthur';
+let excalibur;
+if (name === 'Arthur') 
+{
+    excalibur = 'pulled';
+}
