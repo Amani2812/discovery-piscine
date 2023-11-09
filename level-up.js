@@ -1,7 +1,9 @@
 function shaker(quantity, fruit, alcohol) {
+    let cocktail;
     if (alcohol) {
-        console.log(`Shaking ${quantity} units of ${fruit} with alcohol.`);
+        cocktail = `Shaking ${quantity} units of ${fruit} with alcohol to make a ${fruit} cocktail.`;
     } else {
-        console.log(`Shaking ${quantity} units of ${fruit} without alcohol.`);
+        cocktail = `Shaking ${quantity} units of ${fruit} without alcohol to make a non-alcoholic ${fruit} cocktail.`;
     }
+    return cocktail;
 }
