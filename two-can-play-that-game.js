@@ -1,4 +1,4 @@
-let duosWork(argument1, argument2, argument3) 
+let duos = argument1, argument2, argument3
 {
     console.log(argument1 + ', ' + argument2 + ', and ' + argument3 + '!');
 }
