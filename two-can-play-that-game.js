@@ -1,4 +1,7 @@
-function duosWork(argument1, argument2, argument3) {
-    console.log(argument1 + ', ' + argument2 + ', and ' + argument3 + '!');
+function duos(argument1, argument2) {
+    console.log(argument1 + ' and ' + argument2 + ' !');
 }
-duosWork("Harry", "Ron", "Hermione");
+
+function duosWork(argument1, argument2, argument3) {
+    console.log(argument1 + ' and ' + argument2 + ' ' + argument3 + ' !');
+}
