@@ -1,5 +1,5 @@
 function range(start, end) {
-    if (typeof start != 'number' || typeof end != 'number') {
+    if (typeof start !== 'number' || typeof end !== 'number') {
       throw new Error('Both arguments must be numbers.');
     }
   
