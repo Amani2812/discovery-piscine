@@ -1,4 +1,4 @@
 name = 'Arthur'
-excalibur = None
+excalibur = 'pulled'
 if (name = 'Arthur')
     excalibur = 'pulled'
