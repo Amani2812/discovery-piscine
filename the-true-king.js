@@ -1,2 +1,1 @@
-name = 'Arthur';
-excalibur = 'pulled';
+var excalibur = 'pulled';
