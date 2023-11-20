@@ -1,9 +1,9 @@
 candidate = {
-    physicalAptitudes: 78,
+    physicalAptitudes: 90,
     noFamily: true 
   };
   
-  if (candidate.physicalAptitudes < 80) {
+  if (candidate.physicalAptitudes <80 ) {
     console.log('Stay on Earth');
   } else if (candidate.noFamily) {
     console.log('Go to Mars');
