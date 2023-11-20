@@ -1,5 +1,5 @@
 candidate = {
-    physicalAptitudes: 85,
+    physicalAptitudes: 78,
     noFamily: true 
   };
   
