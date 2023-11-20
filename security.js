@@ -1,4 +1,4 @@
-let traveler = {
+traveler = {
     alreadyHadTheVirus: true, 
     recovered: true, 
     isVaccinated: false 
