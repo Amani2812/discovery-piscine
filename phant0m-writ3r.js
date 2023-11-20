@@ -1,4 +1,4 @@
-word = "excitement"; 
-if (!word.toLowerCase().startsWith('al') && !word.toLowerCase().endsWith('ion')) {
+word = "fermentation"; 
+if (!(word.toLowerCase().startsWith('al') && word.toLowerCase().endsWith('ion'))) {
     console.log(word);
 }
