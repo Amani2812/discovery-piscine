@@ -1,6 +1,6 @@
 candidate = {
     physicalAptitudes: 90,
-    noFamily: true 
+    noFamily: false 
   };
   
   if (candidate.physicalAptitudes < 80) {
@@ -9,5 +9,5 @@ candidate = {
     console.log('mars');
   } else {
     console.log('moon');
-  };
+  }
   
