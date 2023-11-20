@@ -1,2 +1,3 @@
-if (!word.toLowerCase().startsWith('al') && !word.toLowerCase().endsWith('ion')) {
-    console.log(word);}
+const word = 'word';
+
+console.log(word.endsWith('ion'));
