@@ -2,7 +2,7 @@ customer = {
     cash: 15, 
     hasVoucher: true 
 };
-ticketSold = 0;
+ticketSold = 1;
 if (customer.cash >= 9.99 || customer.hasVoucher) {
     ticketSold++;
     console.log('Ticket sold successfully!');
