@@ -1,4 +1,2 @@
-name = 'Arthur'
-excalibur = 'not pulled'
-if (name = 'Arthur');
-    excalibur = 'pulled'
+var Arthur = 'Arthur';
+var excalibur = 'pulled';
