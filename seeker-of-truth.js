@@ -1,4 +1,4 @@
-let truth = ('hello');
+truth = 0;
 if (truth) {
     console.log('The truth was spoken.');
 } else {
