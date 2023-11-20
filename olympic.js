@@ -8,7 +8,7 @@ const pedroIndex = athletes.indexOf('Pedro');
     } else {
       console.log('🥉');
     }
-  } else if (pedroIndex >= 3) {
+  } else if (pedroIndex > 3) {
     console.log(`😞 Pedro is at position ${pedroIndex + 1}`);
   } else {
     console.log('😞 Pedro is not in the ranking');
