@@ -1,6 +1,6 @@
 traveler = {
-    alreadyHadTheVirus: true, 
-    recovered: false, 
-    isVaccinated: false
+    alreadyHadTheVirus: (''), 
+    recovered: (''), 
+    isVaccinated: ('')
 };
 traveler.isImmune = (traveler.alreadyHadTheVirus && traveler.recovered) || traveler.isVaccinated;
