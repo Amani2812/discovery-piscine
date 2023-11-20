@@ -1,5 +1,4 @@
-vips = [];
-
+vips = []; 
 if (vips.includes('George Clooney')) {
   console.log('What else?');
 } else {
