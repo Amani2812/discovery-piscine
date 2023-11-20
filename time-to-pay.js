@@ -1,5 +1,5 @@
 customer = {
-    cash: 15, 
+    cash: 5, 
     hasVoucher: false 
 };
 ticketSold == 0; 
