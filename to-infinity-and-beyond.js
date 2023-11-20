@@ -1,4 +1,4 @@
-const candidate = {
+candidate = {
     physicalAptitudes: 85,
     noFamily: true 
   };
