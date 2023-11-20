@@ -1,5 +1,3 @@
-vips = []; 
-
 let message;
 
 if (vips.includes('George Clooney')) {
