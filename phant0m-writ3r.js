@@ -1,5 +1,4 @@
 word = 'fermentation'; 
-if (!word.toLowerCase().startsWith('al')) {
+if (!word.toLowerCase().startsWith('al')&& word.toLowerCase().endsWith('ion')) {
     console.log(word);
-console.log(word.endsWith('ion'));
 }
