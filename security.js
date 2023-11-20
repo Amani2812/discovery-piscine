@@ -1,5 +1,5 @@
 traveler = {
-    alreadyHadTheVirus: false, 
+    alreadyHadTheVirus: true, 
     recovered: true, 
     isVaccinated: false
 };
