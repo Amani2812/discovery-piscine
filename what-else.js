@@ -1,4 +1,4 @@
-const vips = ['John Doe', 'Jane Doe', 'George Clooney', 'Some Other VIP'];
+vips = ['John Doe', 'Jane Doe', 'George Clooney', 'Some Other VIP'];
 
 if (vips.includes('George Clooney')) {
   console.log('What else?');
