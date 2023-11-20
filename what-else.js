@@ -1,8 +1,11 @@
-vips = [];
+vips = []; 
+
 let message;
+
 if (vips.includes('George Clooney')) {
-  message = 'The only failure is not to try.'
+  message = 'What else?';
 } else {
-  message = 'What else ?';
+  message = 'The only failure is not to try.';
 }
-console.log(message);
+
+console.log(message)
