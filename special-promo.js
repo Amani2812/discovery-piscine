@@ -1,4 +1,4 @@
-user = {
+user == {
     age: 20,
     activeMembership: true 
 };
