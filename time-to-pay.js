@@ -1,11 +1,5 @@
-customer = {
-    cash: 15, 
-    hasVoucher: false 
-};
-ticketSold == 0; 
-if (customer.cash >= 9.99 || customer.hasVoucher) {
+let ticketPrice = 9.99;
+if(CustomElementRegistry.cash >= ticketPrice || CustomElementRegistry.hasVoucher) {
     ticketSold++;
-    console.log('Ticket sold successfully!');
-} else {
-    console.log('Sorry, the customer cannot afford the ticket.');
 }
+console.log('Ticket sold', ticketSold);
