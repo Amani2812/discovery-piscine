@@ -1,4 +1,4 @@
-let customer = {
+customer = {
     cash: 15, 
     hasVoucher: true 
 };
