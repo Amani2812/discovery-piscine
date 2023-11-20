@@ -1,8 +1,6 @@
 traveler = {
     alreadyHadTheVirus: true, 
     recovered: false, 
-    isVaccinated: false 
+    isVaccinated: true
 };
 traveler.isImmune = (traveler.alreadyHadTheVirus && traveler.recovered) || traveler.isVaccinated;
-
-console.log('Is the traveler immune?', traveler.isImmune);
