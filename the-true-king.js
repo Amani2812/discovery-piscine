@@ -1,1 +1,1 @@
-var excalibur = 'pulled';
+excalibur = 'pulled';
