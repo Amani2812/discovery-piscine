@@ -13,6 +13,7 @@ section {
     width: 100%;
     height: calc(100% / 3);
 }
+
 #face {
     background-color: cyan;
 }
