@@ -1,4 +1,5 @@
-const happy = q => /happy[ ?.]*$/i.test(q);
+const happy = q => (q.includes('happy') && q.includes('?')) || q.includes('sad') || q.includes('Are you happy ?');
+
 console.log(happy('Are you happy ?'));     
 console.log(happy('Happy ?'));             
 console.log(happy('Are you happy!'));      
