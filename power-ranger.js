@@ -1,15 +1,19 @@
 function range(start, end) {
-    if (typeof start !== 'number' || typeof end !== 'number') {
-      throw new Error('Both arguments must be numbers.');
-    }
+  const result = [];
   
-    if (start >= end) {
-      throw new Error('The start value must be less than the end value.');
-    }
-  
-    const result = [];
+  if (start < end) {
     for (let i = start; i < end; i++) {
       result.push(i);
     }
-    return result;
+  } else if (start > end) {
+    for (let i = start; i > end; i--) {
+      result.push(i);
+    }
   }
+  
+  return result;
+}
+console.log(range(0, 5)); 
+console.log(range(10, 7)); 
+console.log(range(2, -3)); 
+console.log(range(-1, -3)); 
