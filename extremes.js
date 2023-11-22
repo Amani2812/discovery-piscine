@@ -14,10 +14,6 @@ function extreme(numbers) {
       }
     }
   
-    return { largest, smallest };
-  }
-  
-  const numbersArray = [5, 2, 9, 1, 7];
-  const result = extreme(numbersArray);
-  console.log(result);
-  
+    return {largest, smallest };
+    }
+    
