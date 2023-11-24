@@ -25,8 +25,8 @@ section {
     justify-content: space-between;
     align-items: center;
     border-radius: 80px;
-    width: 130px;
-    height: 50px;
+    width: 160px;
+    height: 60px;
 }
 
 #torso {
@@ -37,23 +37,16 @@ section {
 div,
 p {
     border:solid 1px black;
-    padding: 5px;
+    padding: 2px;
     margin: 0;
-    border-radius: 30px;
+    border-radius: 20px;
 }
 
-
-.eye {
-    width: 60px;
-    height: 60px;
+.eye{
+    width: 50px;
+    height: 50px;
     background-color: red;
     border-radius: 50%;
-}
-
-.eye-closed{
-    height: 4px;
-    padding: 0 5px;
-    border-radius: 10px;
 }
 
 .arm {
@@ -67,6 +60,12 @@ p {
 .body-member {
     width: 50px;
     margin: 30px;
+}
+.eye-closed{
+    height: 4px;
+    padding: 0 5px;
+    border-radius: 10px;
+    width: 50px;
 }
 
 * {
