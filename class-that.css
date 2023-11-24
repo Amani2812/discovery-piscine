@@ -44,10 +44,10 @@ p {
 
 
 .eye {
-    width: 70px;
-    height: 10px;
+    width: 60px;
+    height: 60px;
     background-color: red;
-    border-radius: 70%;
+    border-radius: 50%;
 }
 
 .arm {
@@ -60,7 +60,7 @@ p {
 
 .body-member {
     width: 50px;
-    margin: 20px;
+    margin: 30px;
 }
 * {
     margin: 0;
@@ -87,4 +87,5 @@ section {
 
 #lower-body {
     background-color: lightsalmon;
-}
+} 
+
