@@ -1,3 +1,4 @@
+let numbers
 let biggest = numbers[0];
   let smallest = numbers[0];
 
