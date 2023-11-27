@@ -10,5 +10,3 @@ let biggest = numbers[0];
       smallest = numbers[i];
     }
   }
-
-  return { biggest, smallest };
