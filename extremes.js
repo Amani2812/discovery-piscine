@@ -1,4 +1,4 @@
-let numbers
+let extreme
 let biggest = numbers[0];
   let smallest = numbers[0];
 
