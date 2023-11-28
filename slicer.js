@@ -1,5 +1,23 @@
+
 function slice(input, start, end) {
-  for (let i = start; i < end; i++) {
-    console.log(input[i])
+    if (typeof input === 'string') {
+      return sliceString(input, start, end);
+    } else if (Array.isArray(input)) {
+      return sliceArray(input, start, end);
+    } else {
+      throw new Error('Invalid input. Only strings and arrays are supported.');
+    }
   }
-}
+   function sliceString(str, start, end) {
+    if (end === undefined) {
+      end = str.length;
+    }
+    return str.slice(start, end);
+  }
+  
+  function sliceArray(arr, start, end) {
+    if (end === undefined) {
+      end = arr.length;
+    }
+    return arr.slice(start, end);
+  }
