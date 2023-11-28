@@ -1,3 +1,5 @@
-function customSlice (sequence,start,end) {
-    return sequence.slice(start, end);
+function slice(input,start,end) {
+    for (let i = input; i < end; i++){
+        console.log(input[i])
+    }
 }
