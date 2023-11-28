@@ -9,6 +9,7 @@ function slice(input, start, end) {
     if (end == undefined) {
       end = str.length;
     }
+    let arr
   function sliceArray(arr, start, end) {
     if (end == undefined); } {
       end = arr.length;
