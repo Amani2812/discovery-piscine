@@ -1,4 +1,3 @@
-
 function slice(input, start, end) {
     if (typeof input === 'string') {
       return sliceString(input, start, end);
@@ -8,16 +7,17 @@ function slice(input, start, end) {
       throw new Error('Invalid input. Only strings and arrays are supported.');
     }
   }
-   function sliceString(str, start, end) {
+  function sliceString(str, start, end) {
     if (end === undefined) {
       end = str.length;
     }
-    return str.slice(start, end);
+    return str.substring(start, end);
   }
-  
   function sliceArray(arr, start, end) {
     if (end === undefined) {
       end = arr.length;
     }
     return arr.slice(start, end);
   }
+
+  
