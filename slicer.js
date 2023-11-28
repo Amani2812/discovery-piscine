@@ -7,5 +7,3 @@ function slice(input, start, end) {
     console.log(input[i])
   }
 }
-slice()
-console.log()
