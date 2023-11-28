@@ -3,5 +3,3 @@ function slice(input, start, end) {
     console.log(input[i])
   }
 }
-const slicer = ("")
-let = slicer.slice()
