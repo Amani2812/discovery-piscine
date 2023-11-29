@@ -1,2 +1,3 @@
 popArtists.shift();
 popArtists.pop();
+
