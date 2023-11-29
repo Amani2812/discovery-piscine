@@ -4,3 +4,9 @@ function makeVeryDisco(word) {
     const secondHalf = word.slice(length);
     return secondHalf + firstHalf;
 }
+const discoWords = arguments.map((word) => {
+    if (word === '') {
+        return 'verydisco';
+    }
+    return makeVeryDisco(word.toLowerCase());
+});
