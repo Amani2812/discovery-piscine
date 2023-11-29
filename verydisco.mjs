@@ -4,12 +4,3 @@ function makeVeryDisco(word) {
     const secondHalf = word.slice(length);
     return secondHalf + firstHalf;
 }
-
-function processArguments(arguments) {
-    if (arguments.length === 0) {
-        console.log("very disco");
-        return;
-    }
-    const discoWords = arguments.map((word) => makeVeryDisco(word.toLowerCase()));
-    console.log(discoWords.join(' '));
-}
