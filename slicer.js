@@ -1,3 +1,4 @@
-function slice(input, start, end) 
-[start >= array.length]
-[end >= array.length]
+function slice(input, start, end)
+input >= array.length 
+start >= array.length
+end >= array.length
