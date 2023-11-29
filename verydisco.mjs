@@ -1,5 +1,3 @@
-const args = process.argv.slice(2);
-
 function makeVeryDisco(word) {
     const length = Math.ceil(word.length / 2);
     const firstHalf = word.slice(0, length);
