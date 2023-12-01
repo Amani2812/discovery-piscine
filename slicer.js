@@ -1,3 +1,3 @@
-function slice(input, start, end)
-Array.slice(start,end)
-String.slice(Number)
+function slice(input, start, end){(Number);
+Array.slice(start,end);
+String.slice(Number);}
