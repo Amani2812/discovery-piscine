@@ -3,5 +3,4 @@ function makeVeryDisco(word) {
     const firstHalf = word.slice(0, length);
     const secondHalf = word.slice(length);
     return secondHalf + firstHalf;
-  }
-  
+  }  
