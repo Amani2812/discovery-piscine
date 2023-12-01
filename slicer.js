@@ -1,4 +1,4 @@
-function list() {
+function list(slice) {
         return slice(arguments);
       }
 
