@@ -1,3 +1,4 @@
-function slice(input, start, end){(Number);
-constArray.slice(start,end);
-constString.slice(Number);}
+function slice(start, end);
+start>=Array.length
+end>=Array.length
+slice()
