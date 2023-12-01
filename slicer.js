@@ -1,4 +1,5 @@
-function slice(input,start, end){
-    return input,start,end;}
-const str = ('');
-const array,slice = ([]);
+function list() {
+        return slice(arguments);
+      }
+
+      const list1 = list(1, 2, 3); 
