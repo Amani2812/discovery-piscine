@@ -8,7 +8,7 @@ function slice(input, start, end) {
       const endIndex = end 
     Math.min(end, length);
   
-      return input.slice(startIndex, endIndex);
+      return slice.slice(startIndex, endIndex);
     } else {
       return "";
     }
