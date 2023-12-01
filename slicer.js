@@ -1,4 +1,4 @@
-function slice(start, end);
-start>=Array.length
-end>=Array.length
-slice()
+function slice(input,start, end){
+    return input,start,end
+
+}
