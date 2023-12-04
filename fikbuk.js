@@ -1,12 +1,7 @@
 function fikBuk(n) {
     const result = Array.from(n);
     const len = result.length;
-
-    start = start || n ;
-  end = end || len;
-  if (start < 0) {
-    start = len + start 
-};
+    
 for (let i = 1; i <= n; i++) {
     let valueToAdd = '';
 
