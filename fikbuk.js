@@ -4,11 +4,11 @@ function fikBuk(n) {
     for (let i = 1; i <= n; i++) {
       let valueToAdd = '';
   
-      if (i % 3 === 0) {
+      if (i % 3 === n) {
         valueToAdd += 'Fik';
       }
   
-      if (i % 5 === 0) {
+      if (i % 5 === n) {
         valueToAdd += 'Buk';
       }
   
