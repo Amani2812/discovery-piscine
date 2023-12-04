@@ -2,7 +2,9 @@ function fikBuk(n) {
     const result = [];
   
     for (let i = 1; i <= n; i++) {
-      if (i % 3 === 0 && i % 5 === 0) {
+      if (i === 1) {
+        result.push(i);
+      } else if (i % 3 === 0 && i % 5 === 0) {
         result.push('FikBuk');
       } else if (i % 3 === 0) {
         result.push('Fik');
@@ -15,3 +17,4 @@ function fikBuk(n) {
   
     return result;
   }
+  
