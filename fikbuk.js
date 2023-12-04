@@ -16,7 +16,9 @@ function fikBuk(n) {
         result.push(valueToAdd || i);
       }
     }
-  
+    const result = fikBuk(3);
+    const expected = [1, 2, 'Fik'];
+    
     return result;
   }
   
