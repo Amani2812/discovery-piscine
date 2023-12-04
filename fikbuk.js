@@ -12,8 +12,13 @@ function fikBuk(n) {
         valueToAdd += 'Buk';
       }
   
-      result.push(valueToAdd || i);
+      if (valueToAdd) {
+        result.push(valueToAdd);
+      } else {
+        result.push(i);
+      }
     }
   
     return result;
   }
+  
