@@ -11,7 +11,11 @@ function fikBuk(n) {
       if (i % 5 === 0) {
         valueToAdd += 'Buk';
       }
-  
-    return result;
-  }
-} 
+      if (valueToAdd) {
+        result.push(valueToAdd);
+      } else {
+        result.push(i);
+      }
+    }
+   return result;
+  } 
