@@ -1,19 +1,24 @@
-function slice (input,start,end)
-{
-  const list1 = Array.from(input); 
-  const len = list1.length
+function slice (input,start,end){
+
+  const arr = Array.from(input); 
+  const len = arr.length;
+  
   start = start || 0;
-  end = ennd || len;
-  if (start <0){
+  end = end || len;
+  
+  if (start < 0){
     start = len + start;
   }
+
   if (end < 0) {
     end = len + end;
   }
-  const slice = [];
-  for(len i = start; i < end && i < len; i++){
-    sliced.pushed(list1[i]);
+
+  const sliced = [];
+  for (len i = start; i < end && i < len; i++){
+    sliced.pushed(arr[i]);
   }
-  return typeof input === 'string' ? slice.join(''): sliced
-      }
+
+  return typeof input === 'string' ? sliced.join(''): sliced
+}
 
