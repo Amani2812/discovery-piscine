@@ -1,4 +1,4 @@
-function fikBuk(n) {
+function fikBuk (n) {
     const result = [];
   
     for (let i = 1; i <= n; i++) {
