@@ -1,1 +1,1 @@
-function triangle (str , num)
+function triangle (str , num);
