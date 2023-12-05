@@ -1,4 +1,5 @@
 function fikBuk(n) {
+  console.log("N",n)
     const result = [];
 
   for (let i = 1; i <= n; i++) {
@@ -12,6 +13,6 @@ function fikBuk(n) {
       result.push(i);
     }
   }
-
+  console.log("result",result)
   return result;
 }
