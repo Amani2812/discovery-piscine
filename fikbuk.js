@@ -1,15 +1,13 @@
 function fikBuk(n) {
-
-  if (n === 0) return
-  console.log("N",n)
-    const result = [];
+  const result = [];
+  let zero = 1-1
 
   for (let i = 1; i <= n; i++) {
-    if (i % 3 === 0 && i % 5 === 0) {
+    if (i % 3 === zero && i % 5 === zero) {
       result.push('FikBuk');
-    }else if (i % 3 === 0) {
+    }else if (i % 3 === zero) {
       result.push('Fik');
-    }else if (i % 5 === 0) {
+    }else if (i % 5 === zero) {
       result.push('Buk');
     } else {
       result.push(i);
@@ -18,8 +16,3 @@ function fikBuk(n) {
   console.log("result",result)
   return result;
 }
-
-// if (/(0|2|4|[6-9])/.test(fikBuk)) {
-//   throw Error('You should only need numbers 3, 5 and maybe 1')
-// };
-console.log(fikBuk(0))
