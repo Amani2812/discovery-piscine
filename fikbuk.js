@@ -1,7 +1,6 @@
 function fikBuk(n) {
-    const result = Array.from(n);
-    const len = result.length;
-    
+    const result = [];
+
   for (let i = 1; i <= n; i++) {
     if (i % 3 === 0 && i % 5 === 0) {
       result.push('FikBuk');
