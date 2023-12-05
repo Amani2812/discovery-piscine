@@ -5,7 +5,7 @@ function fikBuk(n) {
 
   for (let i = 1; i <= n; i++) {
 
-    if([0,2,4,6,7,8,9].includes(i){
+    if([0,2,4,6,7,8,9].includes(i)){
       continue;
     }
     if (i % 3 === 0 && i % 5 === 0) {
