@@ -1,6 +1,11 @@
 function toJadenCase(sentence) {
-    return sentence
-      .split(' ')
-      .map(word => word.charAt().toUpperCase() + word.slice(1))
-      .join(' ');
-  }
+  const words = sentence.split(' ');
+
+  const capitalizedWords = words.map(word => {
+      return word.charAt(0).toUpperCase() + word.slice(1);
+  });
+
+  const jadenCaseSentence = capitalizedWords.join(' ');
+
+  return jadenCaseSentence;
+}
