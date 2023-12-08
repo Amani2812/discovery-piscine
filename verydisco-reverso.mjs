@@ -21,6 +21,6 @@ if (process.argv.length < 3) {
         
         console.log(decipheredContent);
     } catch (err) {
-        console.error(`Error reading the file: ${error}`);
+        console.error(`Error reading the file: ${err.message}`);
     }
 }
