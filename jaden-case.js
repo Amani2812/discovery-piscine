@@ -4,8 +4,7 @@ function toJadenCase(sentence) {
   const capitalizedWords = words.map(word => {
       return word.charAt(0).toUpperCase() + word.slice(1);
   });
-  let result = toJadenCase('');
   const jadenCaseSentence = capitalizedWords.join(' ');
-
-  return jadenCaseSentence;
+      return jadenCaseSentence;
 }
+let result = toJadenCase('');
