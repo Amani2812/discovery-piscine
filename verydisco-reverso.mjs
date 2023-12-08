@@ -5,6 +5,7 @@ function reverseVeryDisco(word) {
     const secondHalf = word.slice(length);
     return secondHalf + firstHalf;
 }
+
 function reverseSentenceVeryDisco(sentence) {
     const words = sentence.split(' ');
     const reversedWords = words.map(reverseVeryDisco);
