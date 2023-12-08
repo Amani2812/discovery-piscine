@@ -15,3 +15,10 @@ function makeSentenceVeryDisco(sentence) {
     const discoWords = words.map(makeVeryDisco);
     return discoWords.join(' ');
 }
+if (process.argv.length < 3) {
+  console.error('Please provide an argument.');
+} else {
+  const input = process.argv[2];
+  const result = makeSentenceVeryDisco(input);
+  console.log(result);
+}
