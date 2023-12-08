@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Architect Functions</title>
+</head>
+<body>
+
+<div id="output-container">
+    <!-- Output will be displayed here -->
+</div>
+
+<button onclick="handleGetArchitects()">Get Architects</button>
+<button onclick="handleGetClassical()">Get Classical Architects</button>
+<button onclick="handleGetActive()">Get Active Classical Architects</button>
+<button onclick="handleGetBonannoPisano()">Get Bonanno Pisano</button>
+
+<script>
+    const people = [
+        { name: 'John', profession: 'architect', class: 'classical', isActive: true },
+        { name: 'Alice', profession: 'architect', class: 'classical', isActive: false },
+        { name: 'Bob', profession: 'architect', class: 'classical', isActive: true },
+    ];
+
+    function displayResult(result) {
+        const outputContainer = document.getElementById('output-container');
+        outputContainer.innerHTML = '';
+
+        result.forEach(element => {
+            outputContainer.appendChild(element);
+        });
+    }
+
+    function handleGetArchitects() {
+        const result = getArchitects(people);
+        displayResult(result.flat());
+    }
+
+    function handleGetClassical() {
+        const classicalClass = 'classical';
+        const result = getClassical(people, classicalClass);
+        displayResult(result.flat());
+    }
+
+    function handleGetActive() {
+        const classicalClass = 'classical';
+        const result = getActive(people, classicalClass);
+        displayResult(result.flat());
+    }
+
+    function handleGetBonannoPisano() {
+        const result = getBonannoPisano(people);
+        displayResult(result.flat());
+    }
+</script>
+
+</body>
+</html>
