@@ -11,7 +11,7 @@ export const getClassical = () => {
     const classicalArchitects = Array.from(document.querySelectorAll('a.architect.classical'));
     const nonClassicalArchitects = Array.from(document.querySelectorAll('a.architect:not(.classical)'));
 
-    return [classicalArchitects, nonClassicalArchitects];
+    return [ ];
 };
 
 export const getActive = () => {
