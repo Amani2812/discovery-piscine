@@ -2,14 +2,12 @@ import fs from 'fs';
 function reverseVeryDisco(word) {
     const length = Math.ceil(word.length / 2);
     const firstHalf = word.slice(0, length);
-    const secondHalf = word.slice(0, length);
+    const secondHalf = word.slice(length);
     return secondHalf + firstHalf;
 }
 
 function reverseSentenceVeryDisco(sentence) {
     const words = sentence.split(' ');
-    const reversedWords = words.map(reverseVeryDisco);
-    return reversedWords.join(' ');
 }
 if (process.argv.length < 3) {
     console.error('Please provide the name of the file as an argument.');
