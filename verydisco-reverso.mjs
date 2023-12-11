@@ -18,5 +18,5 @@ fs.readFile(fileName, 'utf8', (err, data) => {
 });
 
 function decipherVeryDisco(content) {
-  return content.split('').reverse().join('').split('').reverse().join('');
+  return content.split('').reverse().join('');
 }
