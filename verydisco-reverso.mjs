@@ -18,6 +18,6 @@ fs.readFile(fileName, 'utf8', (err, data) => {
 });
 
 function reverseVeryDisco(content) {
-
+  // Reversing the string once to get the correct order
   return content.split('').reverse().join('');
 }
