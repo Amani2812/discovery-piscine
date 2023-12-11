@@ -1,7 +1,7 @@
 import fs from 'fs';
 
 if (process.argv.length < 3) {
-  console.error('Please provide the file name as a command line argument.');
+  console.error('');
   process.exit(1);
 }
 
@@ -18,5 +18,6 @@ fs.readFile(fileName, 'utf8', (err, data) => {
 });
 
 function decipherVeryDisco(content) {
+
   return content.split('').reverse().join('');
 }
