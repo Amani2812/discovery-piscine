@@ -13,10 +13,10 @@ fs.readFile(fileName, 'utf8', (err, data) => {
     process.exit(1);
   }
 
-  const reversedContent = reverseVeryDisco(data);
-  console.log(reversedContent);
+  const decipheredContent = decipherVeryDisco(data);
+  console.log(decipheredContent);
 });
-function reverseVeryDisco(content) {
-  return content.split('').reverse().join('');
-}
 
+function decipherVeryDisco(content) {
+  return content.split('').reverse().join('').split('').reverse().join('');
+}
