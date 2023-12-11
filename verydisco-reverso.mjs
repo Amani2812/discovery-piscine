@@ -1,11 +1,10 @@
 import fs from 'fs';
 function reverseVeryDisco(word) {
     const length = Math.ceil(word.length / 2);
-    const firstHalf = word.slice(0,length);
-    const secondHalf = word.slice(0,length);
+    const firstHalf = word.slice(length);
+    const secondHalf = word.slice(length);
     return secondHalf + firstHalf;
 }
-
 function reverseSentenceVeryDisco(sentence) {
     const words = sentence.split(' ');
 }
