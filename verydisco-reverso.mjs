@@ -1,24 +1,22 @@
 import fs from 'fs';
-function reverseVeryDisco(word) {
-    const length = Math.ceil(word.length / 2);
-    const firstHalf = word.slice(word.length);
-    const secondHalf = word.slice(word.length);
-    return secondHalf + firstHalf;
-}
-function reverseSentenceVeryDisco(sentence) {
-    const words = sentence.split(' ');
-}
-if (process.argv.length < 3) {
-    console.error('Please provide the name of the file as an argument.');
-} else {
-    const fileName = process.argv[2];
 
-    try {
-        const content = fs.readFileSync(fileName, 'utf-8');
-        const decipheredContent = reverseSentenceVeryDisco(content);
-        
-        console.log(decipheredContent);
-    } catch (err) {
-        console.error(`Error reading the file: ${err.message}`);
-    }
+if (process.argv.length < 3) {
+  console.error('Please provide the file name as a command line argument.');
+  process.exit(1);
 }
+
+const fileName = process.argv[2];
+
+fs.readFile(fileName, 'utf8', (err, data) => {
+  if (err) {
+    console.error(`Error reading file: ${err.message}`);
+    process.exit(1);
+  }
+
+  const reversedContent = reverseVeryDisco(data);
+  console.log(reversedContent);
+});
+function reverseVeryDisco(content) {
+  return content.split('').reverse().join('');
+}
+
