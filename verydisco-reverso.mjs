@@ -1,7 +1,7 @@
 import fs from 'fs';
 
 function makeVeryDisco(word) {
-  const length = Math.ceil(word.length / 2);
+  const length = Math.floor(word.length / 2);
   const firstHalf = word.slice(0, length);
   const secondHalf = word.slice(length);
   return secondHalf + firstHalf;
@@ -27,5 +27,5 @@ fs.readFile(fileName, 'utf8', (err, data) => {
 
 function reverseVeryDisco(content) {
   const newWord = makeVeryDisco(content)
-  return newWord.split('').reverse().join('');
+  return newWord;
 }
