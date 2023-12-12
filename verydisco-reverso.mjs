@@ -1,6 +1,6 @@
 import fs from 'fs';
 
-function makeVeryDisco(word) {
+function reverseVeryDisco(word) {
   const length = Math.floor(word.length / 2);
   const firstHalf = word.slice(0, length);
   const secondHalf = word.slice(length);
@@ -20,12 +20,18 @@ fs.readFile(fileName, 'utf8', (err, data) => {
     process.exit(1);
   }
 
-  const reversedContent = reverseVeryDisco(data);
+  const reversedContent = makeSentenceReverseVeryDisco(data);
   console.log(reversedContent);
 });
 
 
-function reverseVeryDisco(content) {
-  const newWord = makeVeryDisco(content)
-  return newWord;
+function makeSentenceReverseVeryDisco(sentence) {
+  // const newWord = makeVeryDisco(content)
+  // return newWord;
+  const words = sentence.split(' ');
+  const discoWords = words.map((word) => {
+    const newWord = ReverseVeryDisco(word)
+    return newWord
+  });
+  return discoWords.join(' ');
 }
