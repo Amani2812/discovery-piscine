@@ -30,7 +30,7 @@ function makeSentenceReverseVeryDisco(sentence) {
   // return newWord;
   const words = sentence.split(' ');
   const discoWords = words.map((word) => {
-    const newWord = ReverseVeryDisco(word)
+    const newWord = reverseVeryDisco(word)
     return newWord
   });
   return discoWords.join(' ');
