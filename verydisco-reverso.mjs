@@ -1,5 +1,12 @@
 import fs from 'fs';
 
+function makeVeryDisco(word) {
+  const length = Math.ceil(word.length / 2);
+  const firstHalf = word.slice(0, length);
+  const secondHalf = word.slice(length);
+  return firstHalf + secondHalf;
+}
+
 if (process.argv.length < 3) {
   console.error('Please provide the file name as a command line argument.');
  process.exit(1);
@@ -17,6 +24,9 @@ fs.readFile(fileName, 'utf8', (err, data) => {
   console.log(reversedContent);
 });
 
+
 function reverseVeryDisco(content) {
+  let makeVeryDisco
   return content.split('').reverse().join('');
+  
 }
