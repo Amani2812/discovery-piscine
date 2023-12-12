@@ -2,7 +2,7 @@ function makeVeryDisco(word) {
     const length = Math.ceil(word.length / 2);
     const firstHalf = word.slice(0, length);
     const secondHalf = word.slice(length);
-    return secondHalf + firstHalf;
+    return firstHalf + secondHalf;
 }
 function makeSentenceVeryDisco(sentence) {
     const words = sentence.split(' ');
