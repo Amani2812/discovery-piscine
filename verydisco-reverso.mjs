@@ -4,7 +4,7 @@ function makeVeryDisco(word) {
   const length = Math.ceil(word.length / 2);
   const firstHalf = word.slice(0, length);
   const secondHalf = word.slice(length);
-  return firstHalf + secondHalf;
+  return secondHalf + firstHalf;
 }
 
 if (process.argv.length < 3) {
@@ -26,7 +26,6 @@ fs.readFile(fileName, 'utf8', (err, data) => {
 
 
 function reverseVeryDisco(content) {
-  let makeVeryDisco
-  return content.split('').reverse().join('');
-  
+  const newWord = makeVeryDisco(content)
+  return newWord.split('').reverse().join('');
 }

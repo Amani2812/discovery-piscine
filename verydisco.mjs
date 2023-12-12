@@ -6,7 +6,10 @@ function makeVeryDisco(word) {
 }
 function makeSentenceVeryDisco(sentence) {
     const words = sentence.split(' ');
-    const discoWords = words.map(makeVeryDisco);
+    const discoWords = words.map((word) => {
+      const newWord = makeVeryDisco(word)
+      return newWord
+    });
     return discoWords.join(' ');
 }
 if (process.argv.length < 3) {
